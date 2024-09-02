@@ -1,5 +1,6 @@
 import java.util.Scanner;
 public class prog25 {
+    /*Program to find the sum of the elements of the array.*/
     public static void main(String[] args) {
         System.err.println("");
         Scanner input = new Scanner(System.in);
