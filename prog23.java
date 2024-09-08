@@ -20,5 +20,6 @@ public class prog23 {
             }
             System.out.println(" ");
         }
+        System.out.println(" ");
     }
 }
