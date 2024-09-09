@@ -65,5 +65,6 @@ public class prog32 {
             System.out.println("");
         }
         input.close();
+        System.out.println("");
     }
 }
