@@ -18,6 +18,7 @@ public class prog15 {
     }
     public static class binary_search extends bubble_sort {
         public int count=0;
+        public int index=0;
         public boolean checkout(int array[],int imposter)
         {
             int num=0;
@@ -29,6 +30,7 @@ public class prog15 {
                 num=num+1;
                 if (array[mid]==imposter) {
                     result=true;
+                    index=mid;
                     break;
                 }
                 else if (array[mid]>imposter) {
@@ -58,7 +60,7 @@ public class prog15 {
         System.out.println(" ");
         boolean result = operation.checkout(array,48);
         if (result==true) {
-            System.out.println("Number is present in the array.");
+            System.out.println("Number is present in the array at "+operation.index);
             System.out.println("Count taken by Binary search : "+operation.count);
         }
         else {
