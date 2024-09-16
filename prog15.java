@@ -50,6 +50,7 @@ public class prog15 {
     }
     public static void main(String[] args) {
         int array1[] = {50,27,89,40,10,48,77};
+        System.out.println("");
         binary_search operation = new binary_search();
         int array[] = operation.sort(array1,array1.length);
         System.out.println("Printing the sorted array below:-");
