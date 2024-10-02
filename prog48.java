@@ -1,5 +1,6 @@
 public class prog48
 {
+    /* Program on merge sort. */
 	public static void divide(int arr[],int si,int ei) {
 		if(si>=ei){
 		    return;
