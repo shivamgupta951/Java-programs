@@ -1,6 +1,5 @@
 public class prog47 {
 
-    // Java implementation of QuickSort
     static void swap(int[] arr, int i, int j)
     {
         int temp = arr[i];
@@ -12,9 +11,7 @@ public class prog47 {
         int pivot = arr[high];
         int i = (low - 1);
         for (int j = low; j <= high - 1; j++) {
-
             if (arr[j] < pivot) {
-
                 i++;
                 swap(arr, i, j);
             }

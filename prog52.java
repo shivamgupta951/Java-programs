@@ -12,7 +12,7 @@ public class prog52 {
     public static void main(String[] args) {
         node a = new node(5);
         node b = new node(10);
-        node c = new node(15) :-
+        node c = new node(15);
         node d = new node(20);
         node e = new node(25);
         node f = new node(30);
